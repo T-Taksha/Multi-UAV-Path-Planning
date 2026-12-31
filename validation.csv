@@ -1,0 +1,4 @@
+case,routes_checked,matrix_entries_checked,sweep_rows_checked,coarse_pct,fine_pct,status
+1,21,625,32,10,6,PASS
+2,21,625,32,5,3,PASS
+3,21,625,32,5,1,PASS

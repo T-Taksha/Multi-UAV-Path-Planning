@@ -1,0 +1,26 @@
+node,role,road_name,latitude,longitude,osrm_index_0based,snap_distance_m,osm_link
+Depot_1,site,Millers Road,12.986075,77.589656,19,7.996928332,https://www.openstreetmap.org/?mlat=12.986075&mlon=77.589656#map=16/12.986075/77.589656
+Depot_2,site,CQAL Road,13.011446,77.592761,25,116.9200898,https://www.openstreetmap.org/?mlat=13.011446&mlon=77.592761#map=16/13.011446/77.592761
+Depot_3,site,6th Cross Road,12.971963,77.755139,58,7.244826725,https://www.openstreetmap.org/?mlat=12.971963&mlon=77.755139#map=16/12.971963/77.755139
+Depot_4,site,17th Cross Road,12.979262,77.634565,78,19.14891147,https://www.openstreetmap.org/?mlat=12.979262&mlon=77.634565#map=16/12.979262/77.634565
+Depot_5,site,Swagath Road,12.928569,77.59155,83,0.2212597003,https://www.openstreetmap.org/?mlat=12.928569&mlon=77.59155#map=16/12.928569/77.59155
+Target_01,target,5th A Cross Road,12.95875,77.719018,7,21.37481929,https://www.openstreetmap.org/?mlat=12.95875&mlon=77.719018#map=16/12.95875/77.719018
+Target_02,target,80 Feet Road,12.983112,77.645612,14,63.79500993,https://www.openstreetmap.org/?mlat=12.983112&mlon=77.645612#map=16/12.983112/77.645612
+Target_03,target,Neeladri Road,12.852508,77.643616,18,3.3469848,https://www.openstreetmap.org/?mlat=12.852508&mlon=77.643616#map=16/12.852508/77.643616
+Target_04,target,1st Main Road,13.034628,77.598595,31,12.49206749,https://www.openstreetmap.org/?mlat=13.034628&mlon=77.598595#map=16/13.034628/77.598595
+Target_05,target,NICE Peripheral Ring Road,12.859235,77.654931,39,0.8400777784,https://www.openstreetmap.org/?mlat=12.859235&mlon=77.654931#map=16/12.859235/77.654931
+Target_06,target,2nd Cross Road,12.935142,77.587794,47,0.7393149648,https://www.openstreetmap.org/?mlat=12.935142&mlon=77.587794#map=16/12.935142/77.587794
+Target_07,target,16th Cross Road,12.92809,77.562455,48,1.502265201,https://www.openstreetmap.org/?mlat=12.92809&mlon=77.562455#map=16/12.92809/77.562455
+Target_08,target,10th Cross Road,13.048883,77.579637,50,125.7167682,https://www.openstreetmap.org/?mlat=13.048883&mlon=77.579637#map=16/13.048883/77.579637
+Target_09,target,1st A Main Road,13.0118,77.62134,59,25.00139046,https://www.openstreetmap.org/?mlat=13.0118&mlon=77.62134#map=16/13.0118/77.62134
+Target_10,target,4th Main Road,13.018383,77.590467,61,7.253568937,https://www.openstreetmap.org/?mlat=13.018383&mlon=77.590467#map=16/13.018383/77.590467
+Target_11,target,28th Cross Road,12.922203,77.565264,62,9.97094216,https://www.openstreetmap.org/?mlat=12.922203&mlon=77.565264#map=16/12.922203/77.565264
+Target_12,target,Suranjandas Road,12.983385,77.649494,63,18.14217257,https://www.openstreetmap.org/?mlat=12.983385&mlon=77.649494#map=16/12.983385/77.649494
+Target_13,target,Dr. CV Raman Road,13.014816,77.575077,67,38.53858394,https://www.openstreetmap.org/?mlat=13.014816&mlon=77.575077#map=16/13.014816/77.575077
+Target_14,target,Mutsandra Main Road,12.9489,77.772943,69,120.5962701,https://www.openstreetmap.org/?mlat=12.9489&mlon=77.772943#map=16/12.9489/77.772943
+Target_15,target,6th Cross Road,12.980296,77.640137,70,13.79004033,https://www.openstreetmap.org/?mlat=12.980296&mlon=77.640137#map=16/12.980296/77.640137
+Target_16,target,NeoTown Road,12.825575,77.662682,74,179.2504949,https://www.openstreetmap.org/?mlat=12.825575&mlon=77.662682#map=16/12.825575/77.662682
+Target_17,target,7th Main Road,12.93009,77.633348,77,6.677872065,https://www.openstreetmap.org/?mlat=12.93009&mlon=77.633348#map=16/12.93009/77.633348
+Target_18,target,Hosur Road,12.928854,77.615622,96,13.67322674,https://www.openstreetmap.org/?mlat=12.928854&mlon=77.615622#map=16/12.928854/77.615622
+Target_19,target,2nd Main Road,12.991365,77.547396,97,9.188079698,https://www.openstreetmap.org/?mlat=12.991365&mlon=77.547396#map=16/12.991365/77.547396
+Target_20,target,7th Main Road,12.942585,77.561711,99,12.08649433,https://www.openstreetmap.org/?mlat=12.942585&mlon=77.561711#map=16/12.942585/77.561711
