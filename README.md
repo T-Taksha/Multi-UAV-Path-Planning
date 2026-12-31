@@ -1,4 +1,4 @@
-# Multi-UAV route optimisation 
+# Multi-UAV route optimisation in Bengaluru
 
 How much extra fleet distance is worth travelling to shorten the longest individual route? This single-cell Python notebook compares three ways to assign **7 UAVs to 5 launch sites** while covering **20 targets** in Bengaluru, India.
 
@@ -8,7 +8,7 @@ In Case 1, allowing up to 6% more total distance reduced the longest route from 
 
 ![Comparison of fleet distance and longest route across the three launch configurations](case_comparison.png)
 
-Extract [Multi_UAV_Recon.zip](Multi_UAV_Recon.zip) to open all three case folders, the original data source and the additional timestamped run. The notebook and input files are also available here for direct use.
+Browse the saved results for [Case 1](Case_1/), [Case 2](Case_2/) and [Case 3](Case_3/). The [complete archive](Multi_UAV_Recon.zip) also includes the original data source and an additional timestamped run.
 
 ## What the notebook solves
 
@@ -184,11 +184,15 @@ Distances are in kilometres. The allowance is the maximum permitted percentage i
 
 Case 1 had the lowest fleet distance. Case 3 achieved the shortest individual maximum when optimising that objective alone. Both selected plans reached the same longest route of 48.0505 km, with Case 1 travelling 7.7669 km less in total.
 
-[Case 1 route map](Case_1_final_selection.png) · [Refined Pareto plot](Case_1_pareto_1pct.png) · [Per-UAV routes](Case_1_final_selection_routes.csv)
+| Case | Selected route map | Refined trade-off | Per-UAV routes | Run log |
+| --- | --- | --- | --- | --- |
+| [Case 1](Case_1/) | [Map](Case_1/final_selection.png) | [Pareto plot](Case_1/pareto_1pct.png) | [CSV](Case_1/final_selection_routes.csv) | [Report](Case_1/report.txt) |
+| [Case 2](Case_2/) | [Map](Case_2/final_selection.png) | [Pareto plot](Case_2/pareto_1pct.png) | [CSV](Case_2/final_selection_routes.csv) | [Report](Case_2/report.txt) |
+| [Case 3](Case_3/) | [Map](Case_3/final_selection.png) | [Pareto plot](Case_3/pareto_1pct.png) | [CSV](Case_3/final_selection_routes.csv) | [Report](Case_3/report.txt) |
 
 ## Outputs and reproducibility
 
-Inside the ZIP, the archived results are in `Case_1`, `Case_2` and `Case_3`. New runs write to `results_uav/<case>/<method>/<Fast-or-Pure>/run_<timestamp>/` and leave those folders unchanged.
+The repository and ZIP both contain archived results in `Case_1`, `Case_2` and `Case_3`. New runs write to `results_uav/<case>/<method>/<Fast-or-Pure>/run_<timestamp>/` and leave those folders unchanged.
 
 | Output | Contents |
 | --- | --- |
