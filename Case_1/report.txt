@@ -1,0 +1,94 @@
+Model: compact
+Bengaluru | Case 1 | km | MTZ | 5 launch sites | 20 targets | 7 drones
+Matrix road_distance_km.csv | 16 workers | time limit 0 s (0 = unlimited)
+Coverage at least once
+Drone 1 -> Site 1
+Drone 2 -> Site 2
+Drone 3 -> Site 3
+Drone 4 -> Site 4
+Drone 5 -> Site 5
+Drone 6 -> Site 2
+Drone 7 -> Site 1
+
+Phase 1 | Minimize total cost
+f1* confirmed | f1=131.5005  f2=58.1973  OPTIMAL
+Model variables and constraints (781, 2011) | Phase 1 1.49 s
+Drone 1 | Site 1 | Targets 1 | 13.7227   Site1 -> T19 -> Site1
+Drone 2 | Site 2 | Targets 1 | 2.3347   Site2 -> T10 -> Site2
+Drone 3 | Site 3 | Targets 2 | 19.6641   Site3 -> T14 -> T1 -> Site3
+Drone 4 | Site 4 | Targets 3 | 6.0519   Site4 -> T12 -> T2 -> T15 -> Site4
+Drone 5 | Site 5 | Targets 9 | 58.1973 [BUSIEST]  Site5 -> T18 -> T17 -> T3 -> T16 -> T5 -> T11 -> T7 -> T20 -> T6 -> Site5
+Drone 6 | Site 2 | Targets 3 | 18.3313   Site2 -> T4 -> T8 -> T13 -> Site2
+Drone 7 | Site 1 | Targets 1 | 13.1985   Site1 -> T9 -> Site1
+Map saved to results_uav/Case_1/MTZ/Fast/run_20261223_122712_952927/phase1_f1.png
+
+Phase 2 | Minimize the longest round trip without a total distance budget
+f2* confirmed | f1=273.5097  f2=41.6215  OPTIMAL | 7.12 s
+Here f1 is the total for this plan. Other f2-optimal plans may have different totals.
+Drone 1 | Site 1 | Targets 3 | 38.1514   Site1 -> T7 -> T19 -> T6 -> Site1
+Drone 2 | Site 2 | Targets 3 | 41.3318   Site2 -> T20 -> T9 -> T8 -> Site2
+Drone 3 | Site 3 | Targets 3 | 40.8541   Site3 -> T2 -> T1 -> T14 -> Site3
+Drone 4 | Site 4 | Targets 3 | 33.3059   Site4 -> T12 -> T15 -> T11 -> Site4
+Drone 5 | Site 5 | Targets 2 | 41.6215 [BUSIEST]  Site5 -> T16 -> T5 -> Site5
+Drone 6 | Site 2 | Targets 4 | 37.8843   Site2 -> T10 -> T18 -> T4 -> T13 -> Site2
+Drone 7 | Site 1 | Targets 2 | 40.3607   Site1 -> T3 -> T17 -> Site1
+Map saved to results_uav/Case_1/MTZ/Fast/run_20261223_122712_952927/phase2_f2.png
+
+Phase 3 | Minimize busiest route, breaking ties by total cost
+Cap 58.1972 | f1=136.7015  f2=55.4678  OPTIMAL | 7.30 s
+Cap 55.4677 | f1=138.1351  f2=50.1452  OPTIMAL | 9.25 s
+Switching to exact route selection with 42379 candidate routes
+Cap 50.1451 | f1=138.2657  f2=48.0505  OPTIMAL | 2.44 s
+Cap 48.0504 | f1=142.8695  f2=43.7555  OPTIMAL | 1.10 s
+Cap 43.7554 | f1=143.6318  f2=43.2135  OPTIMAL | 0.35 s
+Cap 43.2134 | f1=167.8350  f2=42.1636  OPTIMAL | 0.22 s
+Cap 42.1635 | f1=169.8935  f2=41.6215  OPTIMAL | 0.22 s
+
+5% sweep | 0% to 100%
+Relax    Epsilon    Budget       f1           f2         Status
+  0%     1.00    131.5005     131.5005      58.1973  OPTIMAL
+  5%     1.05    138.0755     136.7015      55.4678  OPTIMAL
+ 10%     1.10    144.6505     143.6318      43.2135  OPTIMAL
+ 15%     1.15    151.2255     143.6318      43.2135  OPTIMAL
+ 20%     1.20    157.8006     143.6318      43.2135  OPTIMAL
+ 25%     1.25    164.3756     143.6318      43.2135  OPTIMAL
+ 30%     1.30    170.9506     169.8935      41.6215  OPTIMAL
+ 35%     1.35    177.5256     169.8935      41.6215  OPTIMAL
+ 40%     1.40    184.1007     169.8935      41.6215  OPTIMAL
+ 45%     1.45    190.6757     169.8935      41.6215  OPTIMAL
+ 50%     1.50    197.2507     169.8935      41.6215  OPTIMAL
+ 55%     1.55    203.8257     169.8935      41.6215  OPTIMAL
+ 60%     1.60    210.4008     169.8935      41.6215  OPTIMAL
+ 65%     1.65    216.9758     169.8935      41.6215  OPTIMAL
+ 70%     1.70    223.5508     169.8935      41.6215  OPTIMAL
+ 75%     1.75    230.1258     169.8935      41.6215  OPTIMAL
+ 80%     1.80    236.7009     169.8935      41.6215  OPTIMAL
+ 85%     1.85    243.2759     169.8935      41.6215  OPTIMAL
+ 90%     1.90    249.8509     169.8935      41.6215  OPTIMAL
+ 95%     1.95    256.4259     169.8935      41.6215  OPTIMAL
+100%     2.00    263.0010     169.8935      41.6215  OPTIMAL
+Knee +10%  epsilon=1.10  f1=143.6318  f2=43.2135  OPTIMAL
+
+1% sweep | 5% to 15%
+Relax    Epsilon    Budget       f1           f2         Status
+  5%     1.05    138.0755     136.7015      55.4678  OPTIMAL
+  6%     1.06    139.3905     138.2657      48.0505  OPTIMAL
+  7%     1.07    140.7055     138.2657      48.0505  OPTIMAL
+  8%     1.08    142.0205     138.2657      48.0505  OPTIMAL
+  9%     1.09    143.3355     142.8695      43.7555  OPTIMAL
+ 10%     1.10    144.6505     143.6318      43.2135  OPTIMAL
+ 11%     1.11    145.9655     143.6318      43.2135  OPTIMAL
+ 12%     1.12    147.2805     143.6318      43.2135  OPTIMAL
+ 13%     1.13    148.5955     143.6318      43.2135  OPTIMAL
+ 14%     1.14    149.9105     143.6318      43.2135  OPTIMAL
+ 15%     1.15    151.2255     143.6318      43.2135  OPTIMAL
+Knee +6%  epsilon=1.06  f1=138.2657  f2=48.0505  OPTIMAL
+Drone 1 | Site 1 | Targets 5 | 30.6347   Site1 -> T6 -> T11 -> T7 -> T20 -> T19 -> Site1
+Drone 2 | Site 2 | Targets 3 | 18.3313   Site2 -> T4 -> T8 -> T13 -> Site2
+Drone 3 | Site 3 | Targets 2 | 19.6641   Site3 -> T14 -> T1 -> Site3
+Drone 4 | Site 4 | Targets 3 | 6.0519   Site4 -> T12 -> T2 -> T15 -> Site4
+Drone 5 | Site 5 | Targets 5 | 48.0505 [BUSIEST]  Site5 -> T18 -> T17 -> T3 -> T16 -> T5 -> Site5
+Drone 6 | Site 2 | Targets 1 | 2.3347   Site2 -> T10 -> Site2
+Drone 7 | Site 1 | Targets 1 | 13.1985   Site1 -> T9 -> Site1
+Map saved to results_uav/Case_1/MTZ/Fast/run_20261223_122712_952927/final_selection.png
+Elapsed 34.3 s | 9 optimisation stages | results_uav/Case_1/MTZ/Fast/run_20261223_122712_952927
