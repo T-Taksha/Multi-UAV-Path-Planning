@@ -1,4 +1,4 @@
-# Multi-UAV route optimisation in Bengaluru
+# Multi-UAV route optimisation 
 
 How much extra fleet distance is worth travelling to shorten the longest individual route? This single-cell Python notebook compares three ways to assign **7 UAVs to 5 launch sites** while covering **20 targets** in Bengaluru, India.
 
